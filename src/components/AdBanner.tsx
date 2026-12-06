@@ -28,6 +28,7 @@ export default function AdBanner({
       <ins
         className="adsbygoogle block w-full"
         style={{ display: "block" }}
+        data-ad-client="ca-pub-1070738569472471"
         data-ad-slot={slot}
         data-ad-format="auto"
         data-full-width-responsive="true"

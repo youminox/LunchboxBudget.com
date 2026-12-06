@@ -58,6 +58,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  other: {
+    "google-adsense-account": "ca-pub-1070738569472471",
+  },
 };
 
 export const viewport: Viewport = {
@@ -71,6 +74,13 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-US" className={`${outfit.variable} ${inter.variable}`}>
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1070738569472471"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="antialiased selection:bg-lime-300 selection:text-[#0f241e]">
         <JsonLd
           data={{
