@@ -138,7 +138,11 @@ export const organizationLd = {
   email: "info@charlielingan.com",
   founder: {
     "@type": "Person",
-    name: "Carlos Lingan Borja",
+    name: "Carlos Eden Lingan Borja",
+    alternateName: "Charlie Lingan",
+    email: "info@charlielingan.com",
+    url: "https://charlielingan.com",
+    sameAs: ["https://charlielingan.com"],
   },
 };
 

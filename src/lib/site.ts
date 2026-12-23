@@ -1,6 +1,6 @@
 export const SITE_URL = "https://lunchboxbudget.com";
 export const SITE_NAME = "LunchboxBudget.com";
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 
